@@ -1,0 +1,229 @@
+{
+  "main": {
+    "id": "4e3c3b767c196844",
+    "type": "split",
+    "children": [
+      {
+        "id": "3e61f35fd9411e30",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9ffa828877a8a5f6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "block-1-ds-basics/week-3/materials/week-3-resources.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "week-3-resources"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "43af3de5b73bc884",
+    "type": "split",
+    "children": [
+      {
+        "id": "fcdb750b411fe6a0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e26836298ad1cb5a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "f5bb185c0499b3fc",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "ff1e3a60e1a18f33",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 298.5
+  },
+  "right": {
+    "id": "f153c2a6dd06384b",
+    "type": "split",
+    "children": [
+      {
+        "id": "25e51e93c1191f7c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a50b05a5a1d54566",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "README.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки"
+            }
+          },
+          {
+            "id": "794b8424847c1345",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "README.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки"
+            }
+          },
+          {
+            "id": "327dd9fed5a761af",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "5425b2568a79fba2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "ba560cb16d39e1f9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "README.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "9ffa828877a8a5f6",
+  "lastOpenFiles": [
+    "block-1-ds-basics/week-3/practice/homework-diamonds.ipynb",
+    "block-1-ds-basics/week-2/materials/Матчасть/Лекция 2. Градиент и градиентный спуск.md",
+    "block-1-ds-basics/week-2/practice/homework2.ipynb",
+    "block-1-ds-basics/week-2/materials/week-2-resources.md",
+    "block-1-ds-basics/week-2/week-2-resources.md",
+    "block-1-ds-basics/week-2/practice/week-2-resources.md",
+    "block-1-ds-basics/week-2/materials/homework2.ipynb",
+    "block-1-ds-basics/week-2/materials/Матчасть/Лекция 2. Функция и ее производная.md",
+    "block-1-ds-basics/week-2/materials/Матчасть/Лекция 2. Производная функций нескольких переменных.md",
+    "block-1-ds-basics/week-2/materials/Матчасть/Лекция 2. Матрицы и работа с матрицами.md",
+    "block-1-ds-basics/week-2/materials/Матчасть/homework2_df.csv",
+    "block-1-ds-basics/week-2/materials/Матчасть",
+    "block-1-ds-basics/week-2/materials/Book_for_future_work.doc",
+    "block-1-ds-basics/week-1/materials/week-1-resources.md",
+    "block-1-ds-basics/week-1/materials/Лекция 1. Введение в машинное обучение.md",
+    "README.md",
+    "block-1-ds-basics/week-1/practice/homework.ipynb",
+    "block-1-ds-basics/week-1/materials/Лекция 3. Метрики регрессии.md",
+    "block-1-ds-basics/week-1/materials/images/Pasted image 20261015004123.png",
+    "block-1-ds-basics/week-1/materials/images/Pasted image 20261015003335.png",
+    "block-1-ds-basics/week-1/materials/images/Pasted image 20261014004234.png",
+    "block-1-ds-basics/week-1/materials/images/Pasted image 20261007012715.png",
+    "block-1-ds-basics/week-1/materials/images/Pasted image 20261007011622.png",
+    "block-1-ds-basics/week-1/materials/images/Pasted image 20261007011609.png",
+    "block-1-ds-basics/week-1/materials/images/Pasted image 20261007011527.png",
+    "block-1-ds-basics/week-1/materials/images/Pasted image 20261007011349.png",
+    "block-1-ds-basics/week-1/materials/images/Pasted image 20261007010715.png",
+    "block-1-ds-basics/week-1/materials/images/Pasted image 20261007010603.png",
+    "block-1-ds-basics/week-1/materials/Сем2. Регуляризации ЛИНрегр.md",
+    "block-1-ds-basics/week-1/materials/Сем2. ЛОГрегр.md",
+    "block-1-ds-basics/week-1/materials/Сем2. ЛИНрегр.md",
+    "block-1-ds-basics/week-1/materials/Лекция 2. Линейные модели.md",
+    "block-1-ds-basics/week-1/materials/Лекция 2. ДОП ШАД.md",
+    "block-1-ds-basics/week-1/materials/Лекция 1. ДОП ШАД.md",
+    "block-1-ds-basics/week-1/materials/Введение в искусственный интеллект.md"
+  ]
+}
