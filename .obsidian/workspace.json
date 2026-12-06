@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "block-1-ds-basics/week-2/materials/Матчасть/Лекция 2. Градиент и градиентный спуск.md",
+                "file": "block-1-ds-basics/week-2/materials/Матчасть/Лекция 2. Матрицы и работа с матрицами.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Лекция 2. Градиент и градиентный спуск"
+              "title": "Лекция 2. Матрицы и работа с матрицами"
             }
           }
         ]
@@ -190,26 +190,26 @@
   },
   "active": "9ffa828877a8a5f6",
   "lastOpenFiles": [
-    "block-1-ds-basics/week-3/practice/homework-diamonds.ipynb",
+    "block-1-ds-basics/week-1/materials/Лекция 1. Введение в машинное обучение.md",
+    "block-1-ds-basics/week-2/materials/Матчасть/Лекция 2. Функция и ее производная.md",
+    "block-1-ds-basics/week-2/materials/Матчасть/Лекция 2. Производная функций нескольких переменных.md",
+    "block-1-ds-basics/week-2/materials/Матчасть/Лекция 2. Матрицы и работа с матрицами.md",
+    "block-1-ds-basics/week-2/materials/Матчасть/Лекция 2. Градиент и градиентный спуск.md",
+    "block-1-ds-basics/week-1/materials/week-1-resources.md",
+    "block-1-ds-basics/week-2/materials/week-2-resources.md",
     "block-1-ds-basics/week-3/materials/week-3-resources.md",
+    "block-1-ds-basics/week-3/practice/homework-diamonds.ipynb",
     "block-1-ds-basics/week-3/practice",
     "block-1-ds-basics/week-3/materials",
     "block-1-ds-basics/week-3",
     "homework-diamonds.ipynb",
     "block-1-ds-basics/week-3/homework-diamonds.ipynb",
     "block-1-ds-basics/homework-diamonds.ipynb",
-    "block-1-ds-basics/week-2/materials/Матчасть/Лекция 2. Градиент и градиентный спуск.md",
     "block-1-ds-basics/week-2/practice/homework2.ipynb",
-    "block-1-ds-basics/week-2/materials/week-2-resources.md",
     "block-1-ds-basics/week-2/week-2-resources.md",
     "block-1-ds-basics/week-2/practice/week-2-resources.md",
     "block-1-ds-basics/week-2/materials/homework2.ipynb",
-    "block-1-ds-basics/week-2/materials/Матчасть/Лекция 2. Функция и ее производная.md",
-    "block-1-ds-basics/week-2/materials/Матчасть/Лекция 2. Производная функций нескольких переменных.md",
-    "block-1-ds-basics/week-2/materials/Матчасть/Лекция 2. Матрицы и работа с матрицами.md",
     "block-1-ds-basics/week-2/materials/Матчасть/homework2_df.csv",
-    "block-1-ds-basics/week-1/materials/week-1-resources.md",
-    "block-1-ds-basics/week-1/materials/Лекция 1. Введение в машинное обучение.md",
     "README.md",
     "block-1-ds-basics/week-1/materials/Лекция 3. Метрики регрессии.md",
     "block-1-ds-basics/week-1/materials/images/Pasted image 20261015004123.png",
